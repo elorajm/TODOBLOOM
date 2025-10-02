@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo Bloom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Todo Bloom</h2>
+      <!-- A gentle encouragement under the title -->
+      <p>Grow a little happiness with every task 🌸</p>
+
+      <!-- Progress section: shows bar + text (ex: 2/5) -->
+      <div class="progress-circle">
+        <span id="progressText">0/0</span>
+        <div class="bar"><div id="barFill"></div></div>
+      </div>
+    </div>
+
+    <!-- Input for adding tasks (text + button) -->
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Write your task" />
+      <button id="addTask">+</button>
+    </div>
+
+    <!-- List of tasks will be created here with JavaScript -->
+    <ul id="taskList"></ul>
+
+    <!-- “Garden” where flowers grow as tasks get done -->
+    <div id="garden"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
